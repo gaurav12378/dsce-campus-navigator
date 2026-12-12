@@ -15,7 +15,7 @@ Project domain: Societal Problems (Community Project)
 | Gaurav U | 1DS25CS083 |
 | Rishith D | 1DS25CS207 |
 
-Guide: Dr. Kaviths KS
+Guide: Dr. Kavitha KS
 
 ## What it does
 
@@ -33,7 +33,7 @@ Guide: Dr. Kaviths KS
 | `index.html` | Project web page (the landing page) |
 | `navigator.html` | The navigation app (single file, works offline) |
 | `layout-editor.html` | Layout editor for buildings and paths |
-| `img/` | Screenshots used on the web page |
+| `app-route.jpg`, `app-steps.jpg` | Screenshots used on the web page |
 
 ## Run locally
 
